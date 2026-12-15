@@ -1,0 +1,147 @@
+/* Nirbhay EV — nirbhay.css
+   Nirbhay-specific component styles that complement the core design system. */
+
+/* Scroll progress bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--volt), var(--charge));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  z-index: 600;
+  pointer-events: none;
+}
+
+/* Model filter chips */
+.chip-row {
+  display: flex;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+
+.chip-btn {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-full);
+  border: 1px solid var(--gray-soft);
+  background: var(--white);
+  color: var(--gray-dark);
+  cursor: pointer;
+  transition: all var(--speed) var(--ease);
+  font-family: var(--font-sans);
+}
+
+.chip-btn:hover {
+  border-color: var(--volt);
+  color: var(--navy);
+}
+
+.chip-btn.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--volt);
+}
+
+/* Hero rating + proof */
+.hero-proof {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+  color: var(--gray-mid);
+  font-size: 0.88rem;
+}
+
+.hero-proof strong {
+  color: var(--white);
+}
+
+/* Reviews on dark background */
+#reviews .testimonial {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--white);
+}
+
+#reviews .testimonial blockquote {
+  color: var(--white);
+}
+
+#reviews .t-meta span {
+  color: var(--gray-mid);
+}
+
+/* FAQ accordion container */
+.accordion {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+/* Savings / EMI result formatting */
+.calc-results h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin-bottom: var(--sp-5);
+}
+
+.result-kpi .rk-value {
+  font-size: clamp(1.6rem, 2.4vw, 2rem);
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 3px solid var(--volt);
+  outline-offset: 2px;
+}
+
+/* Reduced motion safety for new widgets */
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-fab {
+    transition: none;
+  }
+  .hero-float {
+    animation: none;
+  }
+}
+
+/* Reveal fail-open safety net (content visible by default) */
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Hero hours badge: keep clear of the model card title on small screens */
+@media (max-width: 900px) {
+  .hero-float {
+    position: static;
+    display: inline-block;
+    margin-top: var(--sp-4);
+    animation: none;
+  }
+}
+
+/* Map fallback card */
+.map-fallback {
+  background: var(--steel);
+  border: 1px solid var(--gray-soft);
+  border-radius: var(--r-lg);
+  padding: var(--sp-6);
+  text-align: center;
+}
+
+.map-fallback[hidden] {
+  display: none;
+}
+

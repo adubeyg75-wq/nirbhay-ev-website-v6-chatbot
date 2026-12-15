@@ -1,0 +1,109 @@
+/* Nirbhay EV - v6 layer (Dec 2026 owner feedback)
+   - Price list "Side by side" view (lead-acid next to lithium phosphate)
+   - Lineup card toggle: lead-acid first
+   - Model spotlight: per-battery table, uncropped art
+   - Battery comparison in plain words (Best / Good / OK / Weak) instead of bars
+   Loaded after v5.css. Animations here only add to the existing ones. */
+
+/* ---------- Lineup card toggle: lead-acid is now the left button ---------- */
+.pw-thumb { transform: none; background: #FFF7ED; }
+.pw[data-chem="li"] .pw-thumb { transform: translateX(100%); background: #fff; }
+.pw[data-chem="lead"] .pw-thumb { transform: none; background: #FFF7ED; }
+.pw-tog button { font-size: .8rem; }
+.pw-tog button small { white-space: nowrap; }
+
+/* ---------- Price list: side by side ---------- */
+.v5-pl-tabs button[data-pl-tab="both"].on { background: linear-gradient(90deg, #9A3412, var(--night) 55%); border-color: var(--night); }
+.pl-both { table-layout: fixed; }
+.pl-both th.pl-opt, .pl-both td.pl-opt { width: 28px; text-align: center; color: #64748B; font-size: .72rem; padding-left: 0; padding-right: 0; }
+.pl-both thead th { vertical-align: bottom; line-height: 1.2; }
+.pl-both thead th small { display: block; text-transform: none; letter-spacing: 0; font-weight: 500; font-size: .66rem; margin-top: 2px; }
+.pl-both .pl-h-lead { color: #9A3412; background: #FFF7ED; border-radius: 8px 8px 0 0; padding-left: 8px; }
+.pl-both .pl-h-li { color: var(--green-ink); background: #F0FDF4; border-radius: 8px 8px 0 0; padding-left: 8px; }
+.pl-both td.pl-c { vertical-align: top; padding: 8px; }
+.pl-both tr td.pl-c:nth-child(2) { background: #FFFBF5; }
+.pl-both tr td.pl-c:nth-child(3) { background: #F7FEF9; }
+.pl-both td.pl-c b { display: block; font-size: .98rem; color: var(--night); }
+.pl-both td.pl-c span { display: block; font-size: .74rem; color: var(--gray-dark); margin-top: 1px; overflow-wrap: anywhere; }
+.pl-both td.pl-na { font-style: italic; color: var(--gray-dark); }
+.pl-card .pl-sub { font-size: .76rem; margin: 8px 0 0; }
+.pl-card .pl-motor { font-size: .74rem; color: #64748B; margin: 8px 0 0; }
+
+/* ---------- Model spotlight ---------- */
+/* Art was cropped and oversized (object-fit: cover on a square). Show the whole picture, a bit smaller. */
+.v4-spot-media { aspect-ratio: 4 / 3.4; }
+.v4-spot-media img { object-fit: contain; object-position: 50% 45%; padding: 6% 8% 16%; box-sizing: border-box; }
+.v4-spot-tag span { color: #CBD5E1; }
+.v4-spot-item { min-height: min(46vh, 560px); }
+.v6-vt-wrap { overflow-x: auto; margin: 0 0 14px; border-radius: 12px; border: 1px solid var(--gray-soft); }
+.v6-vt { width: 100%; border-collapse: collapse; font-size: .84rem; min-width: 300px; }
+.v6-vt th, .v6-vt td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #F1F5F9; vertical-align: top; }
+.v6-vt thead th { font-size: .66rem; text-transform: uppercase; letter-spacing: .05em; color: #64748B; background: var(--paper); }
+.v6-vt thead th.li { color: var(--green-ink); }
+.v6-vt tbody th { font-family: var(--font-display); color: var(--night); white-space: nowrap; }
+.v6-vt tbody th small, .v6-vt td small { display: block; font-weight: 400; font-size: .7rem; color: #64748B; }
+.v6-vt td { font-weight: 700; font-family: var(--font-display); color: var(--night); white-space: nowrap; }
+.v6-vt td.li { color: var(--green-ink); }
+.v6-vt tbody tr:last-child > * { border-bottom: 0; }
+.v4-spot-item.on .v6-vt tbody tr { animation: v6-row .5s cubic-bezier(.22,1,.36,1) both; }
+.v4-spot-item.on .v6-vt tbody tr:nth-child(2) { animation-delay: .07s; }
+.v4-spot-item.on .v6-vt tbody tr:nth-child(3) { animation-delay: .14s; }
+@keyframes v6-row { from { opacity: 0; transform: translateX(10px); } to { opacity: 1; transform: none; } }
+.v6-vt-note { font-size: .78rem; color: var(--gray-dark); margin: -6px 0 12px; font-style: italic; }
+@media (max-width: 960px) {
+  .v4-spot-item .thumb { object-fit: contain; background: radial-gradient(circle at 50% 45%, #15283f, var(--night) 70%); padding: 4% 6%; box-sizing: border-box; }
+}
+
+/* ---------- Battery comparison in plain words ---------- */
+.v6-r { display: inline-block; font: 700 .72rem/1 var(--font-display); padding: 5px 9px; border-radius: 999px; letter-spacing: .02em; }
+.v6-r-best { background: #DCFCE7; color: #166534; }
+.v6-r-good { background: #CFFAFE; color: #155E75; }
+.v6-r-ok { background: #FEF3C7; color: #92400E; }
+.v6-r-weak { background: #FEE2E2; color: #991B1B; }
+.v6-bat-simple { margin: 0 0 22px; }
+.v6-bat-legend { display: flex; gap: 6px; justify-content: center; margin-bottom: 10px; flex-wrap: wrap; }
+.v6-bat-scroll { overflow-x: auto; border-radius: var(--r-lg); border: 1px solid var(--gray-soft); background: #fff; }
+.v6-bat-table { width: 100%; border-collapse: collapse; min-width: 720px; font-size: .86rem; }
+.v6-bat-table th, .v6-bat-table td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid #F1F5F9; }
+.v6-bat-table thead th { background: var(--paper); vertical-align: bottom; }
+.v6-bat-table thead th b { display: block; font: 700 .95rem/1.2 var(--font-display); color: var(--night); margin-top: 6px; }
+.v6-bat-table tbody th { font: 700 .86rem/1.25 var(--font-display); color: var(--night); width: 17%; }
+.v6-bat-table td small { display: block; margin-top: 5px; color: var(--gray-dark); font-size: .78rem; line-height: 1.3; }
+.v6-bat-table td.lfp, .v6-bat-table th.lfp { background: #F0FDF4; }
+.v6-bat-table thead th.lfp { background: #DCFCE7; box-shadow: inset 0 3px 0 var(--volt); }
+.v6-bat-table tr.v6-bestfor td small { margin-top: 0; color: var(--night); font-weight: 600; }
+.v6-bat-table tbody tr:last-child > * { border-bottom: 0; }
+.v6-ours { display: inline-block; font-style: normal; font: 700 .64rem/1 var(--font-display); text-transform: uppercase; letter-spacing: .06em; background: var(--volt); color: #fff; padding: 4px 7px; border-radius: 999px; margin-top: 6px; }
+.v6-ours-lead { background: #F97316; }
+.v5-bat-card header .v6-ours { margin: 0 0 0 6px; vertical-align: middle; }
+.v6-bat-take { max-width: 860px; margin: 14px auto 0; text-align: center; color: var(--night); font-size: .95rem; }
+.v6-bat-take b { color: var(--green-ink); }
+/* pills pop in row by row when the table scrolls into view (replaces the old bar fill animation) */
+.js-motion .v6-bat-table:not(.in) .v6-r { opacity: 0; transform: scale(.6); }
+.v6-bat-table .v6-r { transition: opacity .45s ease, transform .5s cubic-bezier(.34,1.56,.64,1); transition-delay: calc(var(--i, 0) * 90ms + .1s); }
+.v6-bat-table tbody tr { --i: 0; }
+.v6-rates { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.v6-rates li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 8px; font-size: .8rem; color: var(--gray-dark); }
+.v6-rates li small { grid-column: 1 / -1; font-size: .74rem; color: #64748B; }
+.js-motion .v5-bat-grid:not(.in) .v6-rates .v6-r { opacity: 0; transform: translateX(8px); }
+.v6-rates .v6-r { transition: opacity .4s ease, transform .5s cubic-bezier(.22,1,.36,1); }
+.v6-rates li:nth-child(2) .v6-r { transition-delay: .1s; } .v6-rates li:nth-child(3) .v6-r { transition-delay: .2s; } .v6-rates li:nth-child(4) .v6-r { transition-delay: .3s; }
+@media (prefers-reduced-motion: reduce) {
+  .js-motion .v6-bat-table:not(.in) .v6-r, .js-motion .v5-bat-grid:not(.in) .v6-rates .v6-r { opacity: 1; transform: none; }
+  .v4-spot-item.on .v6-vt tbody tr { animation: none; }
+}
+.pl-both td.pl-c span.pl-bat { white-space: nowrap; font-size: .7rem; color: #64748B; }
+.v4-spot, .v4-spot-list, .v4-spot-item { min-width: 0; }
+@media (max-width: 960px) {
+  .v4-spot-item .thumb { aspect-ratio: 16 / 10; max-height: 240px; }
+}
+.v6-ours { white-space: nowrap; }
+.v6-bat-hint { display: none; text-align: center; font-size: .78rem; color: #64748B; margin: 0 0 8px; }
+@media (max-width: 760px) {
+  .v6-bat-hint { display: block; }
+  .v6-bat-table { min-width: 640px; font-size: .8rem; }
+  .v6-bat-table th, .v6-bat-table td { padding: 10px; }
+  .v6-bat-table tbody th, .v6-bat-table thead th:first-child { position: sticky; left: 0; z-index: 1; background: #fff; width: 104px; box-shadow: 1px 0 0 var(--gray-soft); }
+  .v6-bat-table thead th:first-child { background: var(--paper); }
+}
+[data-sw-bat] { text-transform: none; letter-spacing: 0; }

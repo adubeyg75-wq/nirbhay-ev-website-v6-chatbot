@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 196" role="img" aria-label="Nirbhay EV">
+  <title>Nirbhay EV</title>
+  <defs>
+    <linearGradient id="nevArc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B5E26B"/><stop offset=".55" stop-color="#4CC56A"/><stop offset="1" stop-color="#1F9E62"/></linearGradient>
+    <linearGradient id="nevBolt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C2EB72"/><stop offset="1" stop-color="#5CC35A"/></linearGradient>
+    <linearGradient id="nevStem" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9DE5E"/><stop offset="1" stop-color="#22A35E"/></linearGradient>
+    <linearGradient id="nevN" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3F6EA"/></linearGradient>
+  </defs>
+  <!-- ring -->
+  <path d="M32.6 72.6A74 74 0 0 1 163.3 42.4" fill="none" stroke="url(#nevArc)" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M48.3 135.6A74 74 0 0 0 161.7 135.6" fill="none" stroke="url(#nevArc)" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- bolt -->
+  <path d="M114 33 L94 69 L105 69 L92 96 L118 58 L107 58 Z" fill="url(#nevBolt)"/>
+  <!-- N: serif + leg + diagonal -->
+  <path d="M14 79 L58 76 L50 93 Z" fill="url(#nevN)"/>
+  <path d="M43 80 L62 77 L46 150 L30 151 Z" fill="url(#nevN)"/>
+  <path d="M51 77 L66 76 L111 127 L106 146 L97 146 L55 98 Z" fill="url(#nevN)"/>
+  <!-- green stem -->
+  <path d="M129 70 L147 66 L119 141 L106 146 L109 127 Z" fill="url(#nevStem)"/>
+  <!-- scooter -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M146 49 L161 54"/>
+    <path d="M154 54 L170 63 L190 68"/>
+    <path d="M160 69 L195 71 Q209 74 214 86"/>
+    <path d="M178 80 Q198 84 210 100"/>
+    <path d="M187 88 L168 128"/>
+    <path d="M131 133 L176 133"/>
+    <circle cx="211" cy="125" r="20"/>
+    <circle cx="211" cy="125" r="11.5" stroke-width="3.4"/>
+  </g>
+</svg>

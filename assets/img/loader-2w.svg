@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Electric cargo two-wheeler illustration"><title>Electric cargo two-wheeler illustration</title><ellipse cx="320" cy="438" rx="250" ry="14" fill="#0B1220" opacity=".12"/>
+<rect x="70" y="150" width="190" height="130" rx="14" fill="#F56A0A"/>
+<rect x="70" y="150" width="190" height="26" rx="10" fill="#D85A05"/>
+<path d="M92 200h146M92 236h146" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="8" stroke-linecap="round"/>
+<path d="M60 284h230l18 26H76z" fill="#2B2F33"/>
+<path d="M78 306 C90 270 150 262 210 268 L300 268 C330 268 350 300 380 316 L470 316 C470 260 450 200 420 150 L452 140 C500 210 530 280 534 352 L520 372 H120 C96 372 74 350 78 306Z" fill="#57B264"/>
+<path d="M300 268 L380 316 L470 316 L462 340 L372 340 L296 292Z" fill="#3E8F4E" opacity=".55"/>
+<path d="M420 150 L452 140 L470 104 L444 98Z" fill="#2B2F33"/>
+<path d="M430 96 L520 82" stroke="#2B2F33" stroke-width="14" stroke-linecap="round"/>
+<rect x="486" y="70" width="40" height="22" rx="8" fill="#2B2F33"/>
+<path d="M470 150 C496 152 512 170 516 196 L490 196 C486 180 478 168 466 166Z" fill="#F2C632"/>
+<path d="M120 372 L300 372" stroke="#E9ECE6" stroke-width="6" opacity=".6"/>
+<path d="M78 260 L64 300" stroke="#F2C632" stroke-width="10" stroke-linecap="round"/>
+<circle cx="150" cy="380" r="54" fill="#2B2F33"/><circle cx="150" cy="380" r="28" fill="#E9ECE6"/><circle cx="150" cy="380" r="16" fill="#9AA39C"/><circle cx="150" cy="380" r="6" fill="#2B2F33"/><circle cx="492" cy="380" r="54" fill="#2B2F33"/><circle cx="492" cy="380" r="28" fill="#E9ECE6"/><circle cx="492" cy="380" r="16" fill="#9AA39C"/><circle cx="492" cy="380" r="6" fill="#2B2F33"/></svg>

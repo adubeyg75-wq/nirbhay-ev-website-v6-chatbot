@@ -1,0 +1,9 @@
+{
+  "name": "nirbhay-ev-website",
+  "version": "5.0.0",
+  "private": true,
+  "description": "Nirbhay EV - electric two-wheeler showroom website",
+  "scripts": {
+    "start": "python -m http.server 8080 --directory ."
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Electric cargo three-wheeler illustration"><title>Electric cargo three-wheeler illustration</title><ellipse cx="320" cy="438" rx="250" ry="14" fill="#0B1220" opacity=".12"/>
+<path d="M40 250 H330 V330 H40Z" fill="#57B264"/>
+<path d="M40 250 H330 V268 H40Z" fill="#3E8F4E"/>
+<path d="M58 284 H312" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="8" stroke-linecap="round"/>
+<path d="M40 330 H330 L322 350 H48Z" fill="#2B2F33"/>
+<path d="M340 360 V160 C340 120 370 100 410 100 H470 C520 100 560 150 580 230 L596 300 C600 330 590 350 560 356 Z" fill="#57B264"/>
+<path d="M370 160 C372 134 388 122 412 122 H462 C496 122 524 156 540 206 L548 234 H370Z" fill="#CFE9F5"/>
+<path d="M370 234 H548" stroke="#3E8F4E" stroke-width="6"/>
+<rect x="378" y="252" width="40" height="10" rx="5" fill="#2B2F33"/>
+<path d="M560 270 C580 270 592 284 594 302 L572 302Z" fill="#F2C632"/>
+<path d="M330 330 H600 V360 H330Z" fill="#2B2F33"/>
+<circle cx="140" cy="386" r="50" fill="#2B2F33"/><circle cx="140" cy="386" r="26" fill="#E9ECE6"/><circle cx="140" cy="386" r="15" fill="#9AA39C"/><circle cx="140" cy="386" r="6" fill="#2B2F33"/><circle cx="520" cy="386" r="50" fill="#2B2F33"/><circle cx="520" cy="386" r="26" fill="#E9ECE6"/><circle cx="520" cy="386" r="15" fill="#9AA39C"/><circle cx="520" cy="386" r="6" fill="#2B2F33"/></svg>

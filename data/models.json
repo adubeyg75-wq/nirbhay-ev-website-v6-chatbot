@@ -1,0 +1,373 @@
+[
+  {
+    "id": "plus",
+    "name": "Plus",
+    "tagline": "Smart Choice for Everyday Ride",
+    "kind": "scooter",
+    "kindLabel": "Scooter",
+    "art": "assets/img/scooter.svg",
+    "popular": false,
+    "lithium": [
+      {
+        "battery": "51V × 24Ah",
+        "volts": 51,
+        "ah": 24,
+        "peakW": 850,
+        "rangeKm": "50-60",
+        "price": 60999
+      },
+      {
+        "battery": "51V × 30Ah",
+        "volts": 51,
+        "ah": 30,
+        "peakW": 850,
+        "rangeKm": "60-70",
+        "price": 67999
+      },
+      {
+        "battery": "51V × 36Ah",
+        "volts": 51,
+        "ah": 36,
+        "peakW": 850,
+        "rangeKm": "75-90",
+        "price": 72999
+      }
+    ],
+    "leadAcid": [
+      {
+        "rangeKm": "60",
+        "price": 48000
+      },
+      {
+        "rangeKm": "80",
+        "price": 58000
+      },
+      {
+        "rangeKm": "90-100",
+        "price": 63000
+      }
+    ]
+  },
+  {
+    "id": "earg",
+    "name": "Earg",
+    "tagline": "More Power More Range",
+    "kind": "scooter",
+    "kindLabel": "Scooter",
+    "art": "assets/img/scooter.svg",
+    "popular": false,
+    "lithium": [
+      {
+        "battery": "51V × 24Ah",
+        "volts": 51,
+        "ah": 24,
+        "peakW": 1000,
+        "rangeKm": "50-60",
+        "price": 67999
+      },
+      {
+        "battery": "51V × 30Ah",
+        "volts": 51,
+        "ah": 30,
+        "peakW": 1000,
+        "rangeKm": "65-75",
+        "price": 77999
+      },
+      {
+        "battery": "51V × 36Ah",
+        "volts": 51,
+        "ah": 36,
+        "peakW": 1000,
+        "rangeKm": "75-90",
+        "price": 81999
+      }
+    ],
+    "leadAcid": [
+      {
+        "rangeKm": "60",
+        "price": 56000
+      },
+      {
+        "rangeKm": "80",
+        "price": 66000
+      },
+      {
+        "rangeKm": "90-100",
+        "price": 73000
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "name": "E4",
+    "tagline": "Style Meets Performance",
+    "kind": "scooter",
+    "kindLabel": "Scooter",
+    "art": "assets/img/scooter.svg",
+    "popular": false,
+    "lithium": [
+      {
+        "battery": "64V × 24Ah",
+        "volts": 64,
+        "ah": 24,
+        "peakW": 1200,
+        "rangeKm": "55-65",
+        "price": 80999
+      },
+      {
+        "battery": "64V × 30Ah",
+        "volts": 64,
+        "ah": 30,
+        "peakW": 1200,
+        "rangeKm": "70-80",
+        "price": 91999
+      },
+      {
+        "battery": "64V × 40Ah",
+        "volts": 64,
+        "ah": 40,
+        "peakW": 1200,
+        "rangeKm": "90-100",
+        "price": 105999
+      }
+    ],
+    "leadAcid": [
+      {
+        "rangeKm": "60",
+        "price": 68000
+      },
+      {
+        "rangeKm": "80",
+        "price": 75000
+      },
+      {
+        "rangeKm": "100-110",
+        "price": 85000
+      }
+    ]
+  },
+  {
+    "id": "alpha",
+    "name": "Alpha",
+    "tagline": "Powerful & Premium",
+    "kind": "scooter",
+    "kindLabel": "Scooter",
+    "art": "assets/img/scooter.svg",
+    "popular": false,
+    "lithium": [
+      {
+        "battery": "64V × 24Ah",
+        "volts": 64,
+        "ah": 24,
+        "peakW": 1200,
+        "rangeKm": "55-65",
+        "price": 86999
+      },
+      {
+        "battery": "64V × 30Ah",
+        "volts": 64,
+        "ah": 30,
+        "peakW": 1200,
+        "rangeKm": "70-80",
+        "price": 97999
+      },
+      {
+        "battery": "64V × 42Ah",
+        "volts": 64,
+        "ah": 42,
+        "peakW": 1200,
+        "rangeKm": "90-100",
+        "price": 112999
+      }
+    ],
+    "leadAcid": [
+      {
+        "rangeKm": "60",
+        "price": 77000
+      },
+      {
+        "rangeKm": "80",
+        "price": 83000
+      },
+      {
+        "rangeKm": "100-110",
+        "price": 92000
+      }
+    ]
+  },
+  {
+    "id": "storm",
+    "name": "Storm",
+    "tagline": "Built for Longer Journeys",
+    "kind": "scooter",
+    "kindLabel": "Scooter",
+    "art": "assets/img/scooter.svg",
+    "popular": false,
+    "lithium": [
+      {
+        "battery": "64V × 30Ah",
+        "volts": 64,
+        "ah": 30,
+        "peakW": 1500,
+        "rangeKm": "60",
+        "price": 117000
+      },
+      {
+        "battery": "64V × 40Ah",
+        "volts": 64,
+        "ah": 40,
+        "peakW": 1500,
+        "rangeKm": "80-90",
+        "price": 132000
+      },
+      {
+        "battery": "64V × 60Ah",
+        "volts": 64,
+        "ah": 60,
+        "peakW": 1500,
+        "rangeKm": "120-130",
+        "price": 151999
+      }
+    ],
+    "leadAcid": [
+      {
+        "rangeKm": "50-60",
+        "price": 98000
+      },
+      {
+        "rangeKm": "90-100",
+        "price": 110000
+      },
+      {
+        "rangeKm": "120+",
+        "price": null
+      }
+    ]
+  },
+  {
+    "id": "loader-2w",
+    "name": "2W Loader",
+    "tagline": "Heavy Load Easy Drive",
+    "kind": "loader2w",
+    "kindLabel": "Cargo 2-wheeler",
+    "art": "assets/img/loader-2w.svg",
+    "popular": false,
+    "lithium": [
+      {
+        "battery": "64V × 30Ah",
+        "volts": 64,
+        "ah": 30,
+        "peakW": 1200,
+        "rangeKm": "55-70",
+        "price": 96999
+      },
+      {
+        "battery": "64V × 45Ah",
+        "volts": 64,
+        "ah": 45,
+        "peakW": 1200,
+        "rangeKm": "85-100",
+        "price": 114999
+      },
+      {
+        "battery": "64V × 60Ah",
+        "volts": 64,
+        "ah": 60,
+        "peakW": 1200,
+        "rangeKm": "110-125",
+        "price": 137999
+      }
+    ],
+    "leadAcid": [
+      {
+        "rangeKm": "60",
+        "price": 80000
+      },
+      {
+        "rangeKm": "80",
+        "price": 88000
+      }
+    ]
+  },
+  {
+    "id": "loader-3w",
+    "name": "3W Loader",
+    "tagline": "More Capacity More Possibilities",
+    "kind": "loader3w",
+    "kindLabel": "Cargo 3-wheeler",
+    "art": "assets/img/loader-3w.svg",
+    "popular": false,
+    "lithium": [
+      {
+        "battery": "64V × 30Ah",
+        "volts": 64,
+        "ah": 30,
+        "peakW": 1500,
+        "rangeKm": "45-60",
+        "price": 126999
+      },
+      {
+        "battery": "64V × 45Ah",
+        "volts": 64,
+        "ah": 45,
+        "peakW": 1500,
+        "rangeKm": "70-85",
+        "price": 144999
+      },
+      {
+        "battery": "64V × 60Ah",
+        "volts": 64,
+        "ah": 60,
+        "peakW": 1500,
+        "rangeKm": "90-120",
+        "price": 167999
+      }
+    ],
+    "leadAcid": [
+      {
+        "rangeKm": "45",
+        "price": 99000
+      },
+      {
+        "rangeKm": "60",
+        "price": 109000
+      }
+    ]
+  },
+  {
+    "id": "activa-3w",
+    "name": "3W Activa",
+    "tagline": "Comfortable Ride for Every Load",
+    "kind": "activa3w",
+    "kindLabel": "3-wheeler",
+    "art": "assets/img/activa-3w.svg",
+    "popular": false,
+    "lithium": [
+      {
+        "battery": "64V × 30Ah",
+        "volts": 64,
+        "ah": 30,
+        "peakW": 1500,
+        "rangeKm": "45-60",
+        "price": 101999
+      },
+      {
+        "battery": "64V × 45Ah",
+        "volts": 64,
+        "ah": 45,
+        "peakW": 1500,
+        "rangeKm": "70-85",
+        "price": 120399
+      },
+      {
+        "battery": "64V × 60Ah",
+        "volts": 64,
+        "ah": 60,
+        "peakW": 1500,
+        "rangeKm": "90-120",
+        "price": 142999
+      }
+    ],
+    "leadAcid": []
+  }
+]

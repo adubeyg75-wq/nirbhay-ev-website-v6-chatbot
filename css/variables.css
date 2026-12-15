@@ -1,0 +1,65 @@
+/* Nirbhay EV — variables.css (derived from the Nirbhay design system) */
+:root {
+  /* Brand palette (Nirbhay EV) */
+  --volt: #22C55E;
+  --charge: #A3E635;
+  --night: #0B1220;
+  --steel: #1E293B;
+  --paper: #F8FAFC;
+  --signal: #DC2626;
+
+  /* Backward-compatible mapping to existing styles */
+  --navy: var(--night);
+  --navy-deep: #060b14;
+  --navy-light: var(--steel);
+  --navy-tint: #243244;
+  --green: var(--volt);
+  --green-dark: #16A34A;
+  --green-ink: #166534;
+  --gray: var(--paper);
+  --gray-soft: #E2E8F0;
+  --gray-mid: #94A3B8;
+  --gray-dark: #475569;
+  --white: #ffffff;
+  --accent: var(--volt);
+
+  /* Typography */
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Space Grotesk", "Inter", "Segoe UI", system-ui, sans-serif;
+
+  /* Spacing scale */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 5rem;
+  --sp-10: 6rem;
+
+  /* Radii */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-xl: 26px;
+  --r-full: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(11, 18, 32, 0.06), 0 1px 3px rgba(11, 18, 32, 0.08);
+  --shadow-md: 0 4px 12px rgba(11, 18, 32, 0.09), 0 2px 4px rgba(11, 18, 32, 0.06);
+  --shadow-lg: 0 16px 40px rgba(11, 18, 32, 0.14), 0 4px 12px rgba(11, 18, 32, 0.08);
+  --shadow-glow: 0 0 0 1px rgba(34, 197, 94, 0.35), 0 12px 40px rgba(34, 197, 94, 0.18);
+
+  /* Layout */
+  --container: 1200px;
+  --container-narrow: 860px;
+  --header-h: 72px;
+  --header-total: 108px;
+
+  /* Transitions */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --speed: 0.25s;
+}
+

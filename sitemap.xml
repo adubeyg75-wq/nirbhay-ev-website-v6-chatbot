@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace nirbhay-ev.example with the live domain -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nirbhay-ev.example/</loc></url>
+  <url><loc>https://nirbhay-ev.example/scooters.html</loc></url>
+  <url><loc>https://nirbhay-ev.example/why-ev.html</loc></url>
+  <url><loc>https://nirbhay-ev.example/savings.html</loc></url>
+  <url><loc>https://nirbhay-ev.example/service.html</loc></url>
+  <url><loc>https://nirbhay-ev.example/visit.html</loc></url>
+  <url><loc>https://nirbhay-ev.example/test-ride.html</loc></url>
+</urlset>
